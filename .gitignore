@@ -1,0 +1,15 @@
+# Visual Studio / VSCode
+.vscode/
+*.csproj
+*.sln
+*.user
+*.userprefs
+
+# Unity
+Library/
+Temp/
+Obj/
+Logs/
+Build/
+MemoryCaptures/
+*.meta
